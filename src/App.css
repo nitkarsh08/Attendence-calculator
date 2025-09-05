@@ -1,0 +1,70 @@
+.App {
+ text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+  border: 5px solid #02081a;
+  border-radius: 5%;
+  border-style: double;
+  width: fit-content;
+  padding-bottom: 4%;
+  padding-top: 3%;
+  background-color: #c8cbcd;
+  display: grid;
+  justify-content: center;
+  place-items: center; 
+  height: 30vh;
+  margin: 2;
+ 
+}
+h1{
+  text-align: center;
+  text-shadow: #591ac6;
+}
+
+input {
+  text-align: bold;
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 250px;
+  font-size: 16px;
+}
+
+.buttons {
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+button {
+  margin: 15px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculate-btn, .clear-btn {animation: slideIn 2s infinite;}
+   @keyframes slideIn{
+    0% , 100% {transform:scale(1);}
+    50% {transform: scale(1.2);}
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.clear-btn {
+  background: #dc3545;
+}
+
+.clear-btn:hover {
+  background: #a71d2a;
+}
+
+.output {
+  margin-top: 20px;
+  font-size: 18px;
+}
